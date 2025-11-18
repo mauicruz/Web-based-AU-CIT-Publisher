@@ -1,0 +1,329 @@
+/* archive-styles.css */
+
+/* ====================== */
+/* GENERAL STYLES */
+/* ====================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+/* ====================== */
+/* HEADER STYLES */
+/* ====================== */
+.top-header {
+    background-color: white;
+    padding: 10px 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.secondary-header {
+    background-color: #212C61;
+    padding: 20px 0;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+    flex-wrap: wrap;
+}
+
+.navbar ul.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    padding: 0;
+}
+
+.navbar ul.nav-links li a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    padding: 6px 10px;
+    border-radius: 4px;
+    transition: background-color 0.3s;
+}
+
+.navbar ul.nav-links li a:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+.navbar ul.nav-links li a.active {
+    background-color: #f4b400;
+    color: #212C61;
+}
+
+.auth-links {
+    display: flex;
+    gap: 15px;
+}
+
+.auth-links a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+/* ====================== */
+/* MAIN CONTENT STYLES */
+/* ====================== */
+.main-container {
+    width: 95%;
+    max-width: 1400px;
+    margin: 30px auto;
+    display: flex;
+    gap: 30px;
+}
+
+.archive-list {
+    flex: 1;
+    padding: 20px;
+}
+
+.archive-list h2 {
+    margin-bottom: 20px;
+    color: #004085;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 10px;
+}
+
+.no-projects {
+    text-align: center;
+    color: #666;
+    padding: 20px;
+    font-style: italic;
+}
+
+/* ====================== */
+/* PROJECT CARD STYLES */
+/* ====================== */
+.project-card {
+    display: flex;
+    margin-bottom: 20px;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    background: #fff;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.project-thumbnail {
+    min-width: 100px;
+    height: 100px;
+    background-color: #ddd;
+    border-radius: 8px;
+    background-size: cover;
+    background-position: center;
+}
+
+.project-details {
+    flex: 1;
+    padding-left: 15px;
+}
+
+.project-details h3 {
+    color: #004085;
+    margin-bottom: 5px;
+    font-size: 18px;
+}
+
+.submitted-by {
+    color: #666;
+    font-size: 0.9em;
+    margin-bottom: 8px;
+}
+
+.action-buttons {
+    margin-top: 15px;
+    display: flex;
+    gap: 10px;
+}
+
+/* ====================== */
+/* BUTTON STYLES */
+/* ====================== */
+.btn {
+    padding: 8px 16px;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+    transition: background-color 0.3s ease;
+    white-space: nowrap;
+}
+
+/* Primary Buttons (Dark Blue) */
+.search-btn,
+.filter-btn {
+    background-color: #212C61;
+    color: white;
+}
+
+.search-btn:hover,
+.filter-btn:hover {
+    background-color: #1a214f;
+}
+
+/* Success Buttons (Green) */
+.restore-btn,
+.approve-btn {
+    background-color: #28a745;
+    color: white;
+}
+
+.restore-btn:hover,
+.approve-btn:hover {
+    background-color: #218838;
+}
+
+/* ====================== */
+/* FILTER SIDEBAR STYLES */
+/* ====================== */
+.filter-sidebar {
+    width: 250px;
+    min-width: 250px;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+    height: fit-content;
+}
+
+.filter-sidebar h3 {
+    margin-bottom: 15px;
+    color: #004085;
+    font-size: 16px;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 10px;
+}
+
+.filter-group {
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.filter-group label {
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #333;
+    font-size: 14px;
+}
+
+.filter-group input,
+.filter-group select {
+    padding: 8px 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 14px;
+    outline: none;
+    margin-bottom: 5px;
+}
+
+.filter-group input:focus,
+.filter-group select:focus {
+    border-color: #0056b3;
+    box-shadow: 0 0 5px rgba(0,123,255,0.3);
+}
+
+/* ====================== */
+/* SEARCH BAR STYLES */
+/* ====================== */
+/* Update the search bar styles to match dashboard */
+.search-container {
+    margin-bottom: 20px;
+    padding: 10px 20px;
+}
+
+.search-form {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.search-input {
+    flex-grow: 1;
+    padding: 8px 12px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 14px;
+    transition: all 0.3s ease;
+}
+
+.search-input:focus {
+    border-color: #007BFF;
+    outline: none;
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.3);
+}
+
+.search-btn {
+    padding: 8px 16px;
+    background-color: #212C61;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: background-color 0.3s ease;
+}
+
+.search-btn:hover {
+    background-color: #1a234f;
+}
+
+/* ====================== */
+/* RESPONSIVE STYLES */
+/* ====================== */
+.filter-sidebar {
+    position: sticky;
+    top: 20px; /* Distance from top when scrolling */
+    align-self: flex-start; /* Prevents stretching */
+    max-height: calc(100vh - 40px); /* Viewport height minus top offset */
+    overflow-y: auto; /* Enable scrolling if content is too long */
+}
+
+/* Optional: Custom scrollbar styling for the filter sidebar */
+.filter-sidebar::-webkit-scrollbar {
+    width: 6px;
+}
+
+.filter-sidebar::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 10px;
+}
+
+.filter-sidebar::-webkit-scrollbar-thumb {
+    background: #888;
+    border-radius: 10px;
+}
+
+.filter-sidebar::-webkit-scrollbar-thumb:hover {
+    background: #555;
+}
+
+/* Responsive adjustment */
+@media (max-width: 768px) {
+    .filter-sidebar {
+        position: relative; /* Disable sticky on mobile */
+        top: 0;
+        max-height: none;
+    }
+}

@@ -1,0 +1,355 @@
+/* Reset */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+}
+
+/* Header Styling */
+.main-header {
+    background-color: #212C61;
+    color: white;
+    padding-bottom: 0;
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 30px;
+    background-color: white;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.logo-section {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo-section img {
+    height: 48px;
+}
+
+.logo-section h1 {
+    font-size: 20px;
+    color: #212C61;
+    margin: 0;
+}
+
+
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+    flex-wrap: wrap;
+}
+
+.navbar ul.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    padding: 0;
+}
+
+.navbar ul.nav-links li a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    padding: 6px 10px;
+    border-radius: 4px;
+    transition: background-color 0.3s;
+}
+
+.navbar ul.nav-links li a:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+.navbar ul.nav-links li a.active {
+    background-color: #f4b400;
+    color: #212C61;
+}
+
+.auth-links {
+    display: flex;
+    gap: 15px;
+}
+
+.auth-links a {
+    color: #070707;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.auth-links a:hover {
+    background-color: #035dc5;
+    color: #ffffff;
+}
+
+/* User Profile Styles */
+.user-profile {
+    position: relative;
+    display: inline-block;
+}
+
+.user-icon {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background-color: rgba(255, 255, 255, 0.1);
+    padding: 8px 12px;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    border: 2px solid transparent;
+}
+
+.user-icon:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+    border-color: rgba(255, 255, 255, 0.3);
+}
+
+.user-initials {
+    background-color: #f4b400;
+    color: #212C61;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.user-name {
+    color: white;
+    font-weight: 500;
+    font-size: 14px;
+}
+
+.dropdown-arrow {
+    color: white;
+    font-size: 10px;
+    transition: transform 0.3s;
+}
+
+.user-icon:hover .dropdown-arrow {
+    transform: rotate(180deg);
+}
+
+/* Updated Dropdown Menu - Facebook Style */
+.dropdown-menu {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+    min-width: 320px;
+    max-width: 360px;
+    display: none; /* Hidden by default */
+    z-index: 1000;
+    margin-top: 8px;
+    border: 1px solid #e0e0e0;
+    overflow: hidden;
+}
+
+.dropdown-header {
+    padding: 16px 20px;
+    background-color: #f8f9fa;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.dropdown-header strong {
+    color: #1c1e21;
+    font-size: 16px;
+    font-weight: 600;
+    display: block;
+}
+
+.dropdown-menu hr {
+    border: none;
+    border-top: 1px solid #e0e0e0;
+    margin: 0;
+}
+
+.dropdown-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 16px 20px;
+    color: #1c1e21;
+    text-decoration: none;
+    transition: background-color 0.2s;
+    font-size: 15px;
+    font-weight: 500;
+    position: relative;
+}
+
+.dropdown-item:hover {
+    background-color: #f2f2f2;
+}
+
+.dropdown-item:active {
+    background-color: #e4e6ea;
+    
+}
+
+.logout-icon {
+    font-size: 18px;
+    color: #070707;
+    width: 20px;
+    height: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #42a5f5;
+    border-radius: 50%;
+    flex-shrink: 0;
+}
+.logout-link {
+    color: #ff0000; /* Your desired color */
+}
+
+/* Add a small triangle pointer */
+.dropdown-menu::before {
+    content: '';
+    position: absolute;
+    top: -8px;
+    right: 20px;
+    width: 0;
+    height: 0;
+    border-left: 8px solid transparent;
+    border-right: 8px solid transparent;
+    border-bottom: 8px solid #ffffff;
+    z-index: 1001;
+}
+
+.dropdown-menu::after {
+    content: '';
+    position: absolute;
+    top: -9px;
+    right: 20px;
+    width: 0;
+    height: 0;
+    border-left: 8px solid transparent;
+    border-right: 8px solid transparent;
+    border-bottom: 8px solid #e0e0e0;
+    z-index: 1000;
+}
+
+
+/* Content Styling */
+.main-content {
+    padding: 40px 80px;
+}
+
+h1 {
+    color: #2c3e50;
+    margin-bottom: 30px;
+}
+
+/* Dropdown Styling */
+.dropdown-section {
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    overflow: hidden;
+    background-color: white;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.dropdown-header {
+    background-color: #212C61;
+    color: white;
+    padding: 15px 20px;
+    cursor: pointer;
+    font-size: 18px;
+    font-weight: 600;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: background-color 0.3s;
+}
+
+.dropdown-header:hover {
+    background-color: #1a2555;
+}
+
+.dropdown-arrow {
+    font-size: 14px;
+    transition: transform 0.3s;
+}
+
+.dropdown-arrow.open {
+    transform: rotate(180deg);
+}
+
+.dropdown-content {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease;
+    background-color: white;
+}
+
+.dropdown-content.open {
+    max-height: 500px;
+}
+
+.dropdown-content div {
+    padding: 20px;
+    border-top: 1px solid #eee;
+}
+
+.dropdown-content p {
+    font-size: 16px;
+    color: #333;
+    line-height: 1.6;
+    margin: 0;
+}
+
+.dropdown-content ul {
+    margin: 0;
+    padding-left: 20px;
+    font-size: 16px;
+    color: #333;
+    line-height: 1.6;
+}
+
+.dropdown-content ul li {
+    margin-bottom: 8px;
+}
+
+/* Mission/Vision sections */
+.mission-vision {
+    background-color: white;
+    padding: 25px;
+    border-radius: 5px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    margin-bottom: 20px;
+}
+
+.mission-vision h2 {
+    color: #212C61;
+    margin-bottom: 15px;
+    font-size: 20px;
+}
+
+.mission-vision p {
+    font-size: 16px;
+    color: #333;
+    line-height: 1.6;
+    margin: 0;
+}
+
+a {
+    color: #212C61;
+    text-decoration: underline;
+}
